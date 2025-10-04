@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of [Your Name], showcasing projects, skills, and contact information." />
+  <title>[Your Name] - Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <script src="script.js" defer></script>
+  <header role="banner">
+    <nav role="navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="#about-me">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about-me" aria-labelledby="about-me-heading">
+      <h2 id="about-me-heading">About Me</h2>
+      <p>Hello! I'm Jitendra Chaubey, a passionate web developer with experience in building responsive and accessible websites. I enjoy creating clean, user-friendly interfaces and writing efficient code.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+
+      <article>
+        <figure>
+          <img src="project1.png" alt="Screenshot of Project One" />
+          <figcaption>Project One - A responsive portfolio website.</figcaption>
+        </figure>
+        <h3>Project One</h3>
+        <p>This project showcases a responsive portfolio built with HTML, CSS, and JavaScript.</p>
+      </article>
+
+      <article>
+        <figure>
+          <img src="project2.png" alt="Screenshot of Project Two" />
+          <figcaption>Project Two - A task management app.</figcaption>
+        </figure>
+        <h3>Project Two</h3>
+        <p>A task management application built with React and Firebase for real-time collaboration.</p>
+      </article>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul>
+        <li>HTML5 &amp; CSS3</li>
+        <li>JavaScript (ES6+)</li>
+        <li>React.js</li>
+        <li>Node.js &amp; Express</li>
+        <li>Git &amp; GitHub</li>
+        <li>Responsive Design</li>
+        <li>Accessibility (WCAG)</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <form action="#" method="post" aria-describedby="contact-instructions">
+        <p id="contact-instructions">Please fill out the form below to get in touch with me.</p>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required aria-required="true" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required aria-required="true" />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2024 Jitendra Chaubey. All rights reserved.</p>
+  </footer>
+</body>
+</html>
